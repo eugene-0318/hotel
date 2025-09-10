@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+	<title>HOTEL BAGGAGE</title>
+	 <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/sunghyunzz/eulyoo1945/eulyoo1945.css"/>
+
+<meta charset="utf-8">
+
+<style>
+
+
+	h1{font-family: "Eulyoo1945"; font-weight: 600; font-size: 40pt;}
+	h2{font-family: "Eulyoo1945"; font-weight: 600; font-size: 15pt; line-height: 160%; margin: 0; }
+	p{font-family: "Eulyoo1945"; font-weight: 400; font-size: 10pt;}
+	body{text-align: center;}
+	img{width: 500px; }
+	div{padding-top: 50px; padding-bottom: 50px; }
+
+</style>
+
+</head>
+
+<body>
+
+<img src="hotel.jpg">
+	<h1>HOTEL BAGGAGE</h1>
+<p>숙박일에 따른 숙박료 안내 화면입니다.</p>
+
+<div id="price" >
+
+<h2 style="font-weight: 600; padding-top: 100; ">기본 숙박료:</h2>
+<h2>조식 추가 시:</h2>
+<h2>수영장/스파 이용 시:</h2>
+<h2>룸 업그레이드 시:</h2>
+
+<script>
+
+function sum(num){
+c = num * 350000;
+d = num * 350000 + 86000 ;
+e = num * 350000 + 350000 ;
+f = num * 350000 * 2 ;
+
+document.getElementById("price").innerHTML = "<h2 class=>기본 숙박료: " + c + "</h2>" + "<br>" + "<h2>조식 이용 시: " + d + "</h2>" + "<br>" + "<h2>수영장/스파 이용 시: " + e + "</h2>" + "<br>" + "<h2>룸 업그레이드 시: " + f + "</h2>";
+}
+
+
+	{a = prompt("오랜만에 떠난 여행. 몇 일간 머무를 계획인가요? 🧳");
+
+	sum(a);
+}
+
+</script>
+</div>
+
+<p>호텔 이름이 '바가지'로 읽히는 것은 기분 탓입니다.</p>
+
+</body>
+
+</html>
